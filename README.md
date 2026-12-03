@@ -1,6 +1,6 @@
-# Cart2Insights — Decoding E-Commerce Performance
+Cart2Insights — Decoding E-Commerce Performance
 
-Cart2Insights is an e-commerce data analytics project built using the Brazilian E-Commerce Public Dataset by Olist. I developed this project to understand how data analytics can be used to study an e-commerce business, from order trends and revenue to delivery performance and customer reviews.
+Cart2Insights is an e-commerce data analytics project. I developed this project to understand how data analytics can be used to study an e-commerce business, from order trends and revenue to delivery performance and customer reviews.
 
 The project covers the complete data analytics workflow, starting with exploring and cleaning raw datasets, followed by storing the processed data in MySQL, performing analysis using Python, and presenting the findings through an interactive Streamlit dashboard.
 
@@ -16,7 +16,7 @@ The Streamlit dashboard brings the main findings together in one place. It inclu
 - Top 10 product categories based on sales.
 - Automatically generated summaries highlighting key business insights.
 
-## What I Worked On
+What I Worked On
 
 The main goal was to take multiple raw datasets, understand how they relate to each other, and turn them into something useful for business analysis.
 
@@ -41,11 +41,8 @@ The project covers:
 | MySQL | Storing and querying processed data |
 | SQLAlchemy, PyMySQL | Connecting Python with MySQL |
 | Streamlit | Building the interactive dashboard |
-| Jupyter Notebook | Developing and documenting the analysis |
 
 ## Dataset
-
-I used the [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce).
 
 It contains approximately 100,000 orders made between 2016 and 2018. The dataset is divided into nine CSV files, each representing a different part of the e-commerce platform.
 
@@ -59,11 +56,11 @@ It contains approximately 100,000 orders made between 2016 and 2018. The dataset
 | orders | Order status and important order timestamps |
 | products | Product details and category information |
 | sellers | Seller information and locations |
-| category_translation | Portuguese-to-English product category mapping |
+| category_translation | Product category mapping |
 
 The original CSV files are kept separately from the cleaned datasets so that the raw data remains unchanged.
 
-## Project Structure
+Project Structure
 
 ```text
 Cart2Insights/
@@ -90,75 +87,6 @@ Cart2Insights/
 ├── erdiagram.png
 ├── README.md
 └── requirements.txt
-```
-
-## Getting Started
-
-Follow these steps to run the project locally.
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/YOUR-USERNAME/Cart2Insights.git
-cd Cart2Insights
-```
-
-### 2. Create a virtual environment
-
-For Windows:
-
-```bash
-python -m venv venv
-venv\Scripts\activate
-```
-
-### 3. Install the required libraries
-
-```bash
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
-
-### 4. Add the dataset
-
-Download the Olist dataset from the Kaggle link above.
-
-Extract the nine CSV files and place them inside:
-
-```text
-data/raw/
-```
-
-Keep the original filenames, as the notebooks use them when loading the datasets.
-
-### 5. Run the notebooks
-
-Open the project in Jupyter Notebook or VS Code and execute the notebooks in sequence.
-
-The workflow starts with understanding the datasets and checking data quality, followed by cleaning, MySQL integration, feature engineering, and exploratory data analysis.
-
-The cleaned datasets are saved in `data/processed/`. The feature-engineering notebook also generates `enriched_orders.csv`.
-
-### 6. Set up MySQL
-
-Make sure MySQL Server is installed and running.
-
-Run the MySQL integration notebook to create the `cart2insights` database and load the processed datasets into their respective tables.
-
-The notebook prompts for the MySQL password when needed. Database credentials should never be uploaded to GitHub.
-
-### 7. Run the Streamlit dashboard
-
-From the project root, execute:
-
-```bash
-streamlit run streamlit/app.py
-```
-
-Once the application starts, open the local URL displayed in the terminal. By default, Streamlit uses:
-
-```text
-http://localhost:8501
 ```
 
 ## Data Preparation and Analysis
